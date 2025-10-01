@@ -6,5 +6,14 @@ Peça para o usuário informar o endereço de e-mail que possui e, após o usuá
 Usando for...of, crie um novo array contendo apenas os e-mails que são considerados "válidos" (para este exercício, um e-mail válido é aquele que contém o caractere "@").
 Exiba a lista de e-mails válidos.
     */
-
+    let emails = ["contato@site.com", "user.g", "aluno@escola.org", "teste"]
+    let nova = prompt(`Informe o seu endereço de email:`);
+    emails.push(nova);
+    let validos = [];
+    for (let email of emails) {
+        if (email.search(`@`) >= 0) {
+            validos.push(email);
+        }
+    }
+    document.write(`Emails válidos: ${validos.join(", ")}`);
 </script>

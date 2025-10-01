@@ -6,5 +6,15 @@ Peça para o usuário inserir a temperatura do dia anterior (ontem) e também a 
 Ou seja, são duas entradas fornecidas pelos usuários (dois prompts).
 Calcule a média de temperaturas que estão no Array e apresente para o usuário qual foi a média calculada.
     */
-
+    let temperaturas = [25.5, 27.0, 24.8, 28.1, 29.3, 26.5, 25.9];
+    let ontem = Number(prompt(`Informe a temperatura de ontem`));
+    temperaturas.push(ontem);
+    let anteOntem = Number(prompt(`Informe a temperatura de anteontem`));
+    temperaturas.push(anteOntem);
+    let conta = 0
+    for (let media of temperaturas) {
+        conta = conta + media
+    }
+    let mediaFinal = conta / temperaturas.length
+    document.write(`A média das temperaturas é de: ${mediaFinal.toFixed(2)}`);
 </script>

@@ -7,4 +7,16 @@ Você precisa, baseando-se no conteúdo deste Array, descobrir qual a palavra ma
 Apresente para o usuário qual é a palavra mais longa contida no Array.
     */
 
+let palavras = ['javascript', 'html', 'css', 'desenvolvimento', 'web'];
+let nova = prompt(`Informe o seu nome:`);
+palavras.push(nova);
+let maior = 0;
+for(palavra of palavras){
+let soletrado = Array.from(palavra);
+ if(soletrado.length > Array.from(maior).length){
+ maior = palavra;
+ }
+}
+document.write(`A palavra mais longa é: ${maior}`);
+
 </script>

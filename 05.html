@@ -7,4 +7,16 @@ Você deve perguntar para o usuário qual a porcentagem de aumento e, então, ca
 Apresente para o usuário, no final do programa, a soma de todos os preços que estão no Array.
     */
 
+
+    let catalogo = [89.90, 750.00, 1200.50, 40.00];
+    let soma;
+    let aumento = Number(prompt(`Informe a porcentagem do aumento`));
+    aumento = aumento / 100;
+    for (let preco of catalogo) {
+        let precoFinal = preco + (preco * aumento);
+        soma = soma + precoFinal;
+    }
+    document.write(`O preço de todos os itens somados é: ${soma}`);
+    //eu tentei professor
+
 </script>

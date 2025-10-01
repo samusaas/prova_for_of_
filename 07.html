@@ -5,6 +5,19 @@ Você tem um array com os valores de contas não pagas: [50.00, 15.50, 120.00, 8
 Pergunte ao usuário quanto será o Juro aplicado nos valores que estão no Array. Considere que será a mesma taxa de juro para todos. 
 Usando for...of, calcule o custo total de todas as contas já com o juro aplicado.
 Apresente para o usuário qual será o valor final da compra.
-    */
-
+    */  
+    let naoPagas = [50.00, 15.50, 120.00, 80];
+    let juros = NumberPrompt(`Informe a porcentagem de juros aplicado aos valores`);
+    juros = juros / 100;
+    let novoPreco = [];
+    let soma = 0; 
+    for(let faltando of naoPagas){
+        let novo = faltando * juros;
+        novoPreco.push(faltando)
+    };
+    for(let cada of naoPagas){
+        soma = soma + cada;
+    }
+    document.write(`O valor total da compra foi ${soma}`);
+    //depois eu termino, pq tá errado
 </script>
