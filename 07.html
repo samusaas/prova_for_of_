@@ -7,17 +7,16 @@ Usando for...of, calcule o custo total de todas as contas já com o juro aplicad
 Apresente para o usuário qual será o valor final da compra.
     */  
     let naoPagas = [50.00, 15.50, 120.00, 80];
-    let juros = NumberPrompt(`Informe a porcentagem de juros aplicado aos valores`);
+    let juros = Number(prompt(`Informe a porcentagem de juros aplicado aos valores`));
     juros = juros / 100;
     let novoPreco = [];
     let soma = 0; 
-    for(let faltando of naoPagas){
-        let novo = faltando * juros;
-        novoPreco.push(faltando)
-    };
-    for(let cada of naoPagas){
+       for (let faltando of naoPagas) {
+      let novo = faltando + (faltando * juros);
+        novoPreco.push(novo);
+    }
+    for(let cada of novoPreco){
         soma = soma + cada;
     }
-    document.write(`O valor total da compra foi ${soma}`);
-    //depois eu termino, pq tá errado
+    document.write(`O valor total da compra foi ${soma.toFixed(2)}`);
 </script>
