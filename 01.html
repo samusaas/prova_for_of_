@@ -10,7 +10,7 @@ Exiba o número total de alunos aprovados.
     let nova = Number(prompt(`Informe uma nova nota`));
     notas.push(nova);
     for (let nota of notas) {
-        if (nota > 6) {
+        if (nota >= 6) {
             aprovados.push(nota);
         }
     }
